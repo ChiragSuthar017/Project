@@ -1,0 +1,51 @@
+p_id,p_name,category,price
+1,"iPhone 15",Electronics,79999
+2,"Samsung Galaxy S24",Electronics,74999
+3,"Dell Inspiron Laptop",Electronics,58999
+4,"Boat Rockerz Headphones",Electronics,1999
+5,"Apple AirPods",Electronics,12999
+6,"Men T-Shirt",Fashion,799
+7,"Women Kurti",Fashion,1299
+8,"Blue Jeans",Fashion,1799
+9,"Running Shoes",Fashion,2499
+10,"Leather Jacket",Fashion,4999
+11,"Rice 5kg",Groceries,399
+12,"Cooking Oil 1L",Groceries,179
+13,"Green Tea Pack",Groceries,299
+14,"Dry Fruits Box",Groceries,899
+15,"Chocolate Pack",Groceries,499
+16,"Office Chair",Furniture,6999
+17,"Study Table",Furniture,5499
+18,"Sofa Set",Furniture,25999
+19,"Wooden Bed",Furniture,32999
+20,Bookshelf,Furniture,4499
+21,"Face Wash",Beauty,249
+22,"Shampoo Bottle",Beauty,399
+23,Perfume,Beauty,1499
+24,"Lipstick Kit",Beauty,999
+25,"Skin Care Combo",Beauty,1899
+26,"Cricket Bat",Sports,2999
+27,Football,Sports,999
+28,"Badminton Racket",Sports,1599
+29,"Yoga Mat",Sports,799
+30,"Dumbbell Set",Sports,3499
+31,"Python Programming Book",Books,699
+32,"Data Science Handbook",Books,1199
+33,"SQL for Beginners",Books,599
+34,"Machine Learning Guide",Books,1499
+35,"English Speaking Course",Books,899
+36,"Mixer Grinder","Home Appliances",3499
+37,"Microwave Oven","Home Appliances",11999
+38,"Air Fryer","Home Appliances",8999
+39,"Vacuum Cleaner","Home Appliances",7499
+40,"Water Purifier","Home Appliances",12999
+41,"Smart Watch",Electronics,4999
+42,"Bluetooth Speaker",Electronics,2999
+43,Tablet,Electronics,22999
+44,"Power Bank",Electronics,1499
+45,"Gaming Mouse",Electronics,1299
+46,"Women Handbag",Fashion,2199
+47,Sunglasses,Fashion,999
+48,"Casual Shirt",Fashion,1399
+49,Sneakers,Fashion,2899
+50,"Winter Hoodie",Fashion,1999
