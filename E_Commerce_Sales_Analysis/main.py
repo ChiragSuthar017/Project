@@ -2,10 +2,10 @@ import pandas as pd
 import matplotlib.pyplot as plt  
 # load data
 
-customers = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\SQL\customers.csv")
-products = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\SQL\products.csv")
-orders = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\SQL\orders.csv")
-order_items = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\SQL\order_items.csv")
+customers = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\sql_csv_files\customers.csv")
+products = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\sql_csv_files\products.csv")
+orders = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\sql_csv_files\orders.csv")
+order_items = pd.read_csv(r"D:\Project\Project\E_Commerce_Sales_Analysis\sql_csv_files\order_items.csv")
 
 # merge all data in one data frame
 
@@ -100,3 +100,34 @@ plt.xlabel("Name")
 plt.ylabel("Revenue")
 plt.xticks(rotation=45)
 plt.show()
+
+#----------------------------------------------------------------------------------------------------------------
+# EXPORT ANALYSIS OUTPUTS
+#----------------------------------------------------------------------------------------------------------------
+
+c_spend_most.head(10).to_csv(
+    r'D:\Project\Project\E_Commerce_Sales_Analysis\py_output_csv\c_spend_most.csv',
+    index=True
+)
+
+repeat_customers.to_csv(
+    r'D:\Project\Project\E_Commerce_Sales_Analysis\py_output_csv\repeat_customers.csv',
+    index=True
+)
+
+products_dominates.to_csv(
+    r'D:\Project\Project\E_Commerce_Sales_Analysis\py_output_csv\products_dominates.csv',
+    index=False
+)
+
+monthly_sales.to_csv(
+    r'D:\Project\Project\E_Commerce_Sales_Analysis\py_output_csv\monthly_sales.csv',
+    index=False
+)
+
+category_revenue.to_csv(
+    r'D:\Project\Project\E_Commerce_Sales_Analysis\py_output_csv\category_revenue.csv',
+    index=False
+)
+
+print("\nAll analysis files exported successfully!")
